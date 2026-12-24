@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Xem bảng quản lý yêu cầu TMS
+    url: https://github.com/ShirouTuong/tms-requirements/projects
+    about: Mở danh sách Projects để xem bảng TMS — Requirement Tracker.
